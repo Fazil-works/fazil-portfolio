@@ -60,29 +60,27 @@ export const heroData: Hero = {
   description: (
     <>
       <p className="prose-sm text-stone-200 sm:prose-base lg:prose-lg">
-        I'm a <strong className="text-stone-100">Java Backend Developer</strong> and
-        an MCA student from <strong className="text-stone-100">Bhopal, India</strong>.
+        I'm a <strong className="text-stone-100">Java Backend Developer</strong> and an MCA student from{' '}
+        <strong className="text-stone-100">Bhopal, India</strong>.
       </p>
 
       <p className="prose-sm text-stone-200 sm:prose-base lg:prose-lg">
         I build secure and scalable backend applications using
-        <strong className="text-stone-100">
-          {" "}Java, Spring Boot, Hibernate, JPA, REST APIs, MySQL, and PostgreSQL
-        </strong>.
-        I enjoy solving real-world backend problems and continuously learning new technologies.
+        <strong className="text-stone-100"> Java, Spring Boot, Hibernate, JPA, REST APIs, MySQL, and PostgreSQL</strong>
+        . I enjoy solving real-world backend problems and continuously learning new technologies.
       </p>
     </>
   ),
   actions: [
     {
-      href: "/resume.pdf",
-      text: "Resume",
+      href: '/resume.pdf',
+      text: 'Resume',
       primary: true,
       Icon: ArrowDownTrayIcon,
     },
     {
       href: `#${SectionId.Contact}`,
-      text: "Contact",
+      text: 'Contact',
       primary: false,
     },
   ],
@@ -95,10 +93,10 @@ export const aboutData: About = {
   profileImageSrc: profilepic,
   description: `I am an MCA student and Java Backend Developer with a strong interest in backend development. I build secure REST APIs using Java, Spring Boot, Hibernate, JPA, MySQL, and PostgreSQL. I enjoy learning new technologies and solving real-world programming problems.`,
   aboutItems: [
-    { label: 'Location', text: 'Bhopal, India', Icon: MapIcon },
-    { label: 'Education', text: 'Master of Computer Applications', Icon: AcademicCapIcon },
-    { label: 'Role', text: 'Java Backend Developer', Icon: BuildingOffice2Icon },
-    { label: 'Interests', text: 'Backend Development, Cricket', Icon: SparklesIcon },
+    {label: 'Location', text: 'Bhopal, India', Icon: MapIcon},
+    {label: 'Education', text: 'Master of Computer Applications', Icon: AcademicCapIcon},
+    {label: 'Role', text: 'Java Backend Developer', Icon: BuildingOffice2Icon},
+    {label: 'Interests', text: 'Backend Development, Cricket', Icon: SparklesIcon},
   ],
 };
 
@@ -190,7 +188,7 @@ export const skills: SkillGroup[] = [
       },
     ],
   },
-];/**
+]; /**
  * Portfolio section
  */
 export const portfolioItems: PortfolioItem[] = [
@@ -220,9 +218,8 @@ export const education: TimelineItem[] = [
     title: 'Master of Computer Applications (MCA)',
     content: (
       <p>
-        Currently pursuing my MCA with a focus on Java, Spring Boot, REST APIs,
-        Hibernate, JPA, MySQL, and Backend Development. I have also completed a
-        backend development internship and worked on real-world projects.
+        Currently pursuing my MCA with a focus on Java, Spring Boot, REST APIs, Hibernate, JPA, MySQL, and Backend
+        Development. I have also completed a backend development internship and worked on real-world projects.
       </p>
     ),
   },
@@ -232,9 +229,8 @@ export const education: TimelineItem[] = [
     title: 'Bachelor of Computer Applications (BCA)',
     content: (
       <p>
-        Completed BCA with a strong foundation in Java programming, Object-Oriented
-        Programming (OOP), Data Structures, Database Management Systems, and Web
-        Development.
+        Completed BCA with a strong foundation in Java programming, Object-Oriented Programming (OOP), Data Structures,
+        Database Management Systems, and Web Development.
       </p>
     ),
   },
@@ -247,9 +243,8 @@ export const experience: TimelineItem[] = [
     title: 'Backend Developer Intern',
     content: (
       <p>
-        Working as a Backend Developer Intern, developing REST APIs using Java,
-        Spring Boot, Hibernate, JPA, MySQL, and PostgreSQL. Testing APIs with
-        Postman and using Git & GitHub for version control while contributing to
+        Working as a Backend Developer Intern, developing REST APIs using Java, Spring Boot, Hibernate, JPA, MySQL, and
+        PostgreSQL. Testing APIs with Postman and using Git & GitHub for version control while contributing to
         real-world backend applications.
       </p>
     ),
