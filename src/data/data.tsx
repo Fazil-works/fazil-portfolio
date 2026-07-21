@@ -20,7 +20,7 @@ import {
   ContactType,
   Hero,
   HomepageMeta,
-  PortfolioItem,  
+  PortfolioItem,
   SkillGroup,
   Social,
   TestimonialSection,
@@ -56,7 +56,7 @@ export type SectionId = (typeof SectionId)[keyof typeof SectionId];
  */
 export const heroData: Hero = {
   imageSrc: heroImage,
- name: `Hello, I'm Fazil`,
+  name: `Hello, I'm Fazil`,
   description: (
     <>
       <p className="prose-sm text-stone-200 sm:prose-base lg:prose-lg">
@@ -74,18 +74,18 @@ export const heroData: Hero = {
     </>
   ),
   actions: [
-  {
-    href: "/resume.pdf",
-    text: "Resume",
-    primary: true,
-    Icon: ArrowDownTrayIcon,
-  },
-  {
-    href: `#${SectionId.Contact}`,
-    text: "Contact",
-    primary: false,
-  },
-],
+    {
+      href: "/resume.pdf",
+      text: "Resume",
+      primary: true,
+      Icon: ArrowDownTrayIcon,
+    },
+    {
+      href: `#${SectionId.Contact}`,
+      text: "Contact",
+      primary: false,
+    },
+  ],
 };
 
 /**
@@ -93,13 +93,13 @@ export const heroData: Hero = {
  */
 export const aboutData: About = {
   profileImageSrc: profilepic,
- description: `I am an MCA student and Java Backend Developer with a strong interest in backend development. I build secure REST APIs using Java, Spring Boot, Hibernate, JPA, MySQL, and PostgreSQL. I enjoy learning new technologies and solving real-world programming problems.`,
+  description: `I am an MCA student and Java Backend Developer with a strong interest in backend development. I build secure REST APIs using Java, Spring Boot, Hibernate, JPA, MySQL, and PostgreSQL. I enjoy learning new technologies and solving real-world programming problems.`,
   aboutItems: [
-  { label: 'Location', text: 'Bhopal, India', Icon: MapIcon },
-  { label: 'Education', text: 'Master of Computer Applications', Icon: AcademicCapIcon },
-  { label: 'Role', text: 'Java Backend Developer', Icon: BuildingOffice2Icon },
-  { label: 'Interests', text: 'Backend Development, Cricket', Icon: SparklesIcon },
-],
+    { label: 'Location', text: 'Bhopal, India', Icon: MapIcon },
+    { label: 'Education', text: 'Master of Computer Applications', Icon: AcademicCapIcon },
+    { label: 'Role', text: 'Java Backend Developer', Icon: BuildingOffice2Icon },
+    { label: 'Interests', text: 'Backend Development, Cricket', Icon: SparklesIcon },
+  ],
 };
 
 /**

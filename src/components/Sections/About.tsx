@@ -10,9 +10,15 @@ const About: FC = memo(() => {
 
   return (
     <Section className="bg-neutral-800" sectionId={SectionId.About}>
-<div className={classNames('grid grid-cols-1 gap-10', { 'md:grid-cols-4': !!profileImageSrc })}>        {!!profileImageSrc && (
+      <div
+        className={classNames('grid grid-cols-1 gap-10', {
+          'md:grid-cols-4': !!profileImageSrc,
+        })}
+      >
+        {!!profileImageSrc && (
           <div className="col-span-1 flex justify-center md:justify-start">
-<div className="relative h-64 w-64 overflow-hidden rounded-xl shadow-lg">              <Image
+            <div className="relative h-64 w-64 overflow-hidden rounded-xl shadow-lg">
+              <Image
                 alt="about-me-image"
                 className="h-full w-full object-cover"
                 src={profileImageSrc}
@@ -21,9 +27,14 @@ const About: FC = memo(() => {
           </div>
         )}
 
-        <div className={classNames('col-span-1 flex flex-col gap-y-6', { 'md:col-span-3': !!profileImageSrc })}>
+        <div
+          className={classNames('col-span-1 flex flex-col gap-y-6', {
+            'md:col-span-3': !!profileImageSrc,
+          })}
+        >
           <div className="flex flex-col gap-y-2">
             <h2 className="text-2xl font-bold text-white">About me</h2>
+
             <p className="prose prose-sm text-gray-300 sm:prose-base">
               {description}
             </p>
@@ -45,4 +56,5 @@ const About: FC = memo(() => {
 });
 
 About.displayName = 'About';
+
 export default About;
