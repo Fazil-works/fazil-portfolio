@@ -2,8 +2,6 @@ import {
   AcademicCapIcon,
   ArrowDownTrayIcon,
   BuildingOffice2Icon,
-  CalendarIcon,
-  FlagIcon,
   MapIcon,
   SparklesIcon,
 } from '@heroicons/react/24/outline';
@@ -25,7 +23,7 @@ import porfolioImage8 from '../images/portfolio/portfolio-8.jpg';
 import porfolioImage9 from '../images/portfolio/portfolio-9.jpg';
 import porfolioImage10 from '../images/portfolio/portfolio-10.jpg';
 import porfolioImage11 from '../images/portfolio/portfolio-11.jpg';
-import profilepic from '../images/profilepic.jpg';
+import profilepic from '../images/portfolio/profile.jpg';
 import testimonialImage from '../images/testimonial.webp';
 import {
   About,
@@ -33,7 +31,7 @@ import {
   ContactType,
   Hero,
   HomepageMeta,
-  PortfolioItem,
+  PortfolioItem,  
   SkillGroup,
   Social,
   TestimonialSection,
@@ -44,8 +42,8 @@ import {
  * Page meta data
  */
 export const homePageMeta: HomepageMeta = {
-  title: 'React Resume Template',
-  description: "Example site built with Tim Baker's react resume template",
+  title: ' Fazil | Java Backend Developer',
+  description: 'Java Backend Developer Portfolio',
 };
 
 /**
@@ -69,34 +67,36 @@ export type SectionId = (typeof SectionId)[keyof typeof SectionId];
  */
 export const heroData: Hero = {
   imageSrc: heroImage,
-  name: `I'm Tim Baker.`,
+ name: `Hello, I'm Fazil`,
   description: (
     <>
       <p className="prose-sm text-stone-200 sm:prose-base lg:prose-lg">
-        I'm a Victoria based <strong className="text-stone-100">Full Stack Software Engineer</strong>, currently working
-        at <strong className="text-stone-100">Instant Domains</strong> helping build a modern, mobile-first, domain
-        registrar and site builder.
+        I'm a <strong className="text-stone-100">Java Backend Developer</strong> and
+        an MCA student from <strong className="text-stone-100">Bhopal, India</strong>.
       </p>
+
       <p className="prose-sm text-stone-200 sm:prose-base lg:prose-lg">
-        In my free time time, you can catch me training in <strong className="text-stone-100">Muay Thai</strong>,
-        plucking my <strong className="text-stone-100">banjo</strong>, or exploring beautiful{' '}
-        <strong className="text-stone-100">Vancouver Island</strong>.
+        I build secure and scalable backend applications using
+        <strong className="text-stone-100">
+          {" "}Java, Spring Boot, Hibernate, JPA, REST APIs, MySQL, and PostgreSQL
+        </strong>.
+        I enjoy solving real-world backend problems and continuously learning new technologies.
       </p>
     </>
   ),
   actions: [
-    {
-      href: '/assets/resume.pdf',
-      text: 'Resume',
-      primary: true,
-      Icon: ArrowDownTrayIcon,
-    },
-    {
-      href: `#${SectionId.Contact}`,
-      text: 'Contact',
-      primary: false,
-    },
-  ],
+  {
+    href: "/resume.pdf",
+    text: "Resume",
+    primary: true,
+    Icon: ArrowDownTrayIcon,
+  },
+  {
+    href: `#${SectionId.Contact}`,
+    text: "Contact",
+    primary: false,
+  },
+],
 };
 
 /**
@@ -104,17 +104,13 @@ export const heroData: Hero = {
  */
 export const aboutData: About = {
   profileImageSrc: profilepic,
-  description: `Use this bio section as your way of describing yourself and saying what you do, what technologies you like
-  to use or feel most comfortable with, describing your personality, or whatever else you feel like throwing
-  in.`,
+ description: `I am an MCA student and Java Backend Developer with a strong interest in backend development. I build secure REST APIs using Java, Spring Boot, Hibernate, JPA, MySQL, and PostgreSQL. I enjoy learning new technologies and solving real-world programming problems.`,
   aboutItems: [
-    {label: 'Location', text: 'Victoria, BC', Icon: MapIcon},
-    {label: 'Age', text: '29', Icon: CalendarIcon},
-    {label: 'Nationality', text: 'Canadian / Irish', Icon: FlagIcon},
-    {label: 'Interests', text: 'Motorcycles, Muay Thai, Banjos', Icon: SparklesIcon},
-    {label: 'Study', text: 'University of Victoria', Icon: AcademicCapIcon},
-    {label: 'Employment', text: 'Instant Domains, inc.', Icon: BuildingOffice2Icon},
-  ],
+  { label: 'Location', text: 'Bhopal, India', Icon: MapIcon },
+  { label: 'Education', text: 'Master of Computer Applications', Icon: AcademicCapIcon },
+  { label: 'Role', text: 'Java Backend Developer', Icon: BuildingOffice2Icon },
+  { label: 'Interests', text: 'Backend Development, Cricket', Icon: SparklesIcon },
+],
 };
 
 /**
@@ -122,144 +118,106 @@ export const aboutData: About = {
  */
 export const skills: SkillGroup[] = [
   {
-    name: 'Spoken languages',
+    name: 'Backend Development',
     skills: [
       {
-        name: 'English',
-        level: 10,
+        name: 'Java',
+        level: 9,
       },
       {
-        name: 'French',
-        level: 4,
+        name: 'Spring Boot',
+        level: 8,
       },
       {
-        name: 'Spanish',
-        level: 3,
+        name: 'Hibernate',
+        level: 8,
+      },
+      {
+        name: 'JPA',
+        level: 8,
+      },
+      {
+        name: 'REST APIs',
+        level: 9,
       },
     ],
   },
   {
-    name: 'Frontend development',
+    name: 'Frontend (Basic)',
     skills: [
       {
-        name: 'React',
-        level: 9,
+        name: 'HTML',
+        level: 6,
       },
       {
-        name: 'Typescript',
-        level: 7,
+        name: 'CSS',
+        level: 6,
       },
       {
-        name: 'GraphQL',
+        name: 'JavaScript',
+        level: 5,
+      },
+      {
+        name: 'Bootstrap',
         level: 6,
       },
     ],
   },
   {
-    name: 'Backend development',
+    name: 'Database',
     skills: [
       {
-        name: 'Node.js',
+        name: 'MySQL',
+        level: 9,
+      },
+      {
+        name: 'PostgreSQL',
         level: 8,
-      },
-      {
-        name: 'Rust',
-        level: 5,
-      },
-      {
-        name: 'Golang',
-        level: 4,
       },
     ],
   },
   {
-    name: 'Mobile development',
+    name: 'Tools',
     skills: [
       {
-        name: 'React Native',
+        name: 'Git',
+        level: 8,
+      },
+      {
+        name: 'GitHub',
+        level: 8,
+      },
+      {
+        name: 'Maven',
+        level: 8,
+      },
+      {
+        name: 'Postman',
         level: 9,
       },
       {
-        name: 'Flutter',
-        level: 4,
-      },
-      {
-        name: 'Swift',
-        level: 3,
+        name: 'IntelliJ IDEA',
+        level: 9,
       },
     ],
   },
-];
-
-/**
+];/**
  * Portfolio section
  */
 export const portfolioItems: PortfolioItem[] = [
   {
-    title: 'Project title 1',
-    description: 'Give a short description of your project here.',
-    url: 'https://reactresume.com',
+    title: 'Sports Management System',
+    description:
+      'A backend application developed using Java, Spring Boot, Hibernate, JPA, MySQL, and JWT Authentication. It manages students, coaches, sports events, and achievements through secure REST APIs.',
+    url: '#',
     image: porfolioImage1,
   },
   {
-    title: 'Project title 2',
-    description: 'Give a short description of your project here.',
-    url: 'https://reactresume.com',
+    title: 'HR Management System',
+    description:
+      'A Java Spring Boot application for managing employees, departments, and HR operations. Developed REST APIs with Hibernate, JPA, and MySQL to perform secure CRUD operations.',
+    url: '#',
     image: porfolioImage2,
-  },
-  {
-    title: 'Project title 3',
-    description: 'Give a short description of your project here.',
-    url: 'https://reactresume.com',
-    image: porfolioImage3,
-  },
-  {
-    title: 'Project title 4',
-    description: 'Give a short description of your project here.',
-    url: 'https://reactresume.com',
-    image: porfolioImage4,
-  },
-  {
-    title: 'Project title 5',
-    description: 'Give a short description of your project here.',
-    url: 'https://reactresume.com',
-    image: porfolioImage5,
-  },
-  {
-    title: 'Project title 6',
-    description: 'Give a short description of your project here.',
-    url: 'https://reactresume.com',
-    image: porfolioImage6,
-  },
-  {
-    title: 'Project title 7',
-    description: 'Give a short description of your project here.',
-    url: 'https://reactresume.com',
-    image: porfolioImage7,
-  },
-  {
-    title: 'Project title 8',
-    description: 'Give a short description of your project here.',
-    url: 'https://reactresume.com',
-    image: porfolioImage8,
-  },
-  {
-    title: 'Project title 9',
-    description: 'Give a short description of your project here.',
-    url: 'https://reactresume.com',
-    image: porfolioImage9,
-  },
-  {
-    title: 'Project title 10',
-    description: 'Give a short description of your project here.',
-    url: 'https://reactresume.com',
-    image: porfolioImage10,
-  },
-  {
-    title: 'Project title 11',
-    description: 'Give a short description of your project here.',
-    url: 'https://reactresume.com',
-    image: porfolioImage11,
   },
 ];
 
@@ -268,39 +226,42 @@ export const portfolioItems: PortfolioItem[] = [
  */
 export const education: TimelineItem[] = [
   {
-    date: 'April 2007',
-    location: 'Clown college',
-    title: 'Masters in Beer tasting',
-    content: <p>Describe your experience at school, what you learned, what useful skills you have acquired etc.</p>,
+    date: '2024 - Present',
+    location: 'JNCT Professional University, Bhopal',
+    title: 'Master of Computer Applications (MCA)',
+    content: (
+      <p>
+        Currently pursuing my MCA with a focus on Java, Spring Boot, REST APIs,
+        Hibernate, JPA, MySQL, and Backend Development. I have also completed a
+        backend development internship and worked on real-world projects.
+      </p>
+    ),
   },
   {
-    date: 'March 2003',
-    location: 'School of Business',
-    title: 'What did you study 101',
-    content: <p>Describe your experience at school, what you learned, what useful skills you have acquired etc.</p>,
+    date: '2021 - 2024',
+    location: 'Makhanlal Chaturvedi National University, Bhopal',
+    title: 'Bachelor of Computer Applications (BCA)',
+    content: (
+      <p>
+        Completed BCA with a strong foundation in Java programming, Object-Oriented
+        Programming (OOP), Data Structures, Database Management Systems, and Web
+        Development.
+      </p>
+    ),
   },
 ];
 
 export const experience: TimelineItem[] = [
   {
-    date: 'March 2010 - Present',
-    location: 'Awesome Development Company',
-    title: 'Senior UX Engineer',
+    date: 'May 2026 - Present',
+    location: 'Orange Antelopes, Bhopal',
+    title: 'Backend Developer Intern',
     content: (
       <p>
-        Describe work, special projects, notable achievements, what technologies you have been working with, and
-        anything else that would be useful for an employer to know.
-      </p>
-    ),
-  },
-  {
-    date: 'March 2007 - February 2010',
-    location: 'Garage Startup Studio',
-    title: 'Junior bug fixer',
-    content: (
-      <p>
-        Describe work, special projects, notable achievements, what technologies you have been working with, and
-        anything else that would be useful for an employer to know.
+        Working as a Backend Developer Intern, developing REST APIs using Java,
+        Spring Boot, Hibernate, JPA, MySQL, and PostgreSQL. Testing APIs with
+        Postman and using Git & GitHub for version control while contributing to
+        real-world backend applications.
       </p>
     ),
   },
@@ -335,28 +296,30 @@ export const testimonial: TestimonialSection = {
  */
 
 export const contact: ContactSection = {
-  headerText: 'Get in touch.',
-  description: 'Here is a good spot for a message to your readers to let them know how best to reach out to you.',
+  headerText: 'Get in Touch',
+  description:
+    'I am currently looking for Java Backend Developer opportunities. Feel free to contact me for internships, full-time roles, or collaboration on backend projects.',
+
   items: [
     {
       type: ContactType.Email,
-      text: 'reachout@timbaker.me',
-      href: 'mailto:reachout@timbaker.me',
+      text: 'fazil97529@gmail.com',
+      href: 'mailto:fazil97529@gmail.com',
     },
     {
       type: ContactType.Location,
-      text: 'Victoria BC, Canada',
-      href: 'https://www.google.ca/maps/place/Victoria,+BC/@48.4262362,-123.376775,14z',
+      text: 'Bhopal, Madhya Pradesh, India',
+      href: 'https://maps.google.com/?q=Bhopal,Madhya+Pradesh,India',
     },
     {
-      type: ContactType.Instagram,
-      text: '@tbakerx',
-      href: 'https://www.instagram.com/tbakerx/',
+      type: ContactType.LinkedIn,
+      text: 'Abdul Fazil',
+      href: 'https://www.linkedin.com/in/abdul-fazil-3b3b29280/',
     },
     {
       type: ContactType.Github,
-      text: 'tbakerx',
-      href: 'https://github.com/tbakerx',
+      text: 'Fazil-works',
+      href: 'https://github.com/Fazil-works',
     },
   ],
 };
@@ -365,9 +328,19 @@ export const contact: ContactSection = {
  * Social items
  */
 export const socialLinks: Social[] = [
-  {label: 'Github', Icon: GithubIcon, href: 'https://github.com/tbakerx'},
-  {label: 'Stack Overflow', Icon: StackOverflowIcon, href: 'https://stackoverflow.com/users/8553186/tim-baker'},
-  {label: 'LinkedIn', Icon: LinkedInIcon, href: 'https://www.linkedin.com/in/timbakerx/'},
-  {label: 'Instagram', Icon: InstagramIcon, href: 'https://www.instagram.com/reactresume/'},
-  {label: 'Twitter', Icon: TwitterIcon, href: 'https://twitter.com/TimBakerx'},
+  {
+    label: 'Github',
+    Icon: GithubIcon,
+    href: 'https://github.com/Fazil-works',
+  },
+  {
+    label: 'LinkedIn',
+    Icon: LinkedInIcon,
+    href: 'https://www.linkedin.com/in/abdul-fazil-3b3b29280/',
+  },
+  {
+    label: 'Instagram',
+    Icon: InstagramIcon,
+    href: 'https://www.instagram.com/___f_a_z_i_l___/',
+  },
 ];
